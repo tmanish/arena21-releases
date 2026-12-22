@@ -20,11 +20,11 @@
   <br><sub>Example conversation in Arena21 for Mac</sub>
 </p>
 
-**macOS 14 or later · Apple silicon and Intel.** The universal installer for Arena21 1.0 build 4 is `Arena21-1.0-build-4-universal.dmg`. The app and disk image are Developer ID signed. This test build has not been notarized, so macOS may block it.
+**macOS 14 or later · Apple silicon and Intel.** The universal installer for Arena21 1.0 build 5 is `Arena21-1.0-build-5-universal.dmg`. Both `Arena21.app` and the disk image are Developer ID signed and notarized by Apple.
 
-## Install a test build
+## Install or update
 
-Open the DMG, drag **Arena21** to **Applications**, then eject the disk image. Quit any earlier version before opening the new copy. Once installed in **Applications**, choose **Arena21 → Check for Updates…** inside the app to verify and install future signed releases, or download the latest DMG manually. Back up an existing library before testing if you might need to downgrade.
+Open the DMG, drag **Arena21** to **Applications**, then eject the disk image. Quit any earlier version before opening the new copy. Once installed in **Applications**, choose **Arena21 → Check for Updates…** inside the app to verify and install future signed releases, or download the latest DMG manually. Back up an existing library before upgrading if you might need to downgrade.
 
 Published installers appear under **Assets** on the [Releases](https://github.com/tmanish/arena21-releases/releases) page. The automatic GitHub source archives contain the guide and screenshots.
 

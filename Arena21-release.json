@@ -1,13 +1,13 @@
 {
   "version": "1.0",
-  "build": 4,
-  "tag": "v1.0-build.4",
+  "build": 5,
+  "tag": "v1.0-build.5",
   "minimumSystemVersion": "14.0",
-  "publishedAt": "2026-12-22T06:45:01Z",
-  "dmgName": "Arena21-1.0-build-4-universal.dmg",
-  "dmgURL": "https://github.com/tmanish/arena21-releases/releases/download/v1.0-build.4/Arena21-1.0-build-4-universal.dmg",
-  "sha256": "e824b516714a9a789627dd992938d89369ce61595df540facb6341b00a1e6080",
-  "size": 11998085,
-  "releaseURL": "https://github.com/tmanish/arena21-releases/releases/tag/v1.0-build.4",
-  "notes": "• Universal macOS 14.0+ build (Apple silicon and Intel), signed with Developer ID (Y3Z7JQ2PQC).\n• Built-in Software Update (Arena21 → Check for Updates…) with SHA-256 and Developer ID signature verification.\n• Multi-agent Chats, project Rooms with source citations, Play experiences, personal assistant delegation, and Chess with MP4 replay export."
+  "publishedAt": "2026-12-22T17:01:58Z",
+  "dmgName": "Arena21-1.0-build-5-universal.dmg",
+  "dmgURL": "https://github.com/tmanish/arena21-releases/releases/download/v1.0-build.5/Arena21-1.0-build-5-universal.dmg",
+  "sha256": "4cb6587f30f7d36530a0d059fc4a14e73f48f442009981bdb03f71d54bedad40",
+  "size": 12001326,
+  "releaseURL": "https://github.com/tmanish/arena21-releases/releases/tag/v1.0-build.5",
+  "notes": "• Universal macOS 14.0+ build (Apple silicon and Intel), Developer ID signed (Y3Z7JQ2PQC) and notarized by Apple with stapled offline tickets.\n• Built-in Software Update (Arena21 → Check for Updates…) with SHA-256 and Developer ID signature verification.\n• Multi-agent Chats, project Rooms with source citations, Play experiences, personal assistant delegation, and Chess with MP4 replay export."
 }
